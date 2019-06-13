@@ -1,0 +1,1 @@
+This shard is brought to you by [watzon](https://github.com/watzon). Please take a moment to check out my [other shards](https://github.com/search?q=topic%3Acrystal+user%3Awatzon).
