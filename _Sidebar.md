@@ -1,2 +1,0 @@
-- [Home](https://github.com/watzon/apatite/wiki)
-- [Installation](https://github.com/watzon/apatite/wiki/installation)
