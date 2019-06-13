@@ -1,0 +1,1 @@
+Thank you for your interest in Apatite, my attempt at bringing some of NumPy and SciPy to Crystal. Remember that PR's are always welcome!
