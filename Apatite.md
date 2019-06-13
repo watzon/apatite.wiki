@@ -1,0 +1,3 @@
+The main purpose of Apatite is to wrap all the Linear Algebra functions I can into one library. My hope is that this can be helpful for machine learning applications. Eventually I would like to also throw Calculus into the mix as well.
+
+The base `Apatite` module contains a number of helpful class methods to give easy access to the multitude of classes and modules included in the rest of the library. Until the library hits V1 these functions may change a lot, so I will not bother to list the whole API here. For a list of available methods you can [check the docs](https://watzon.github.io/apatite).
